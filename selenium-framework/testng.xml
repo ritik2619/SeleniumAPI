@@ -1,0 +1,11 @@
+<suite name="ValidationSuite">
+	<test name="ValidationTests">
+		<classes>
+			<class name="tests.Validationflow">
+			</class>
+		</classes>
+
+	</test>
+
+
+</suite>
